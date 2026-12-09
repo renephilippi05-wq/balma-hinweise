@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-09T14:45:00+01:00",
+  "notices": [
+    {
+      "id": "lech-warth-2026-12-09",
+      "kind": "road-closure",
+      "route": "lech-warth",
+      "since": "2026-12-09T22:00:00+01:00",
+      "reason": "avalanche",
+      "detour": "via-flexen-arlberg",
+      "validUntil": "2026-12-11T12:00:00+01:00",
+      "managedBy": "manual",
+      "source": "Lawinenkommissionen Lech und Warth (Meldung an Rene, 09.12.2026)"
+    }
+  ]
+}
