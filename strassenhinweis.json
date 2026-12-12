@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-12T09:00:26+01:00",
+  "updatedAt": "2026-12-12T09:15:25+01:00",
   "notices": [
     {
       "id": "lech-warth-2026-12-09",
@@ -14,17 +14,6 @@
       "sourceLabel": "Gemeinde Lech, News 09.12.2026: Lawinenkommissionen Lech und Warth, ab 22.00 Uhr bis auf Weiteres",
       "apiBestaetigt": true,
       "detour": "via-flexen-arlberg"
-    },
-    {
-      "id": "flexenpass-202612120800",
-      "kind": "road-closure",
-      "route": "flexenpass",
-      "validUntil": "2026-12-12T14:00:26+01:00",
-      "managedBy": "watcher",
-      "apiBestaetigt": true,
-      "source": "https://www.lechzuers.com/de/live-infos/strassenbericht",
-      "sourceLabel": "lechzuers.com Straßenbericht",
-      "detour": "none"
     }
   ]
 }
